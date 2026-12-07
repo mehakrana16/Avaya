@@ -1,0 +1,9 @@
+Remote Work Policy
+
+Hybrid Model: Zentara follows a hybrid model. Employees must work from the office on Tuesdays, Wednesdays and Thursdays, and may work remotely on Mondays and Fridays. Employees who wish to work fully remote for more than 2 weeks need written approval from their department head.
+
+Home Office Allowance: A one-time home office allowance of 15,000 rupees is provided to every employee after completing 6 months of service.
+
+Internet Reimbursement: The company reimburses up to 1,000 rupees per month of internet charges for employees working remotely at least 2 days a week.
+
+Security: Employees working remotely must connect through the company VPN, called ZenGuard, and must never use public Wi-Fi without it.

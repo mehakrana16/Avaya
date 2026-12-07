@@ -1,0 +1,49 @@
+{
+  "k": 3,
+  "summaries": {
+    "baseline": {
+      "hit@1": 0.6666666666666666,
+      "hit@3": 0.7777777777777778,
+      "recall@3": 0.7777777777777778,
+      "mrr@10": 0.75,
+      "avg_retrieval_ms": 71.27204444582782,
+      "faithfulness": 0.9444444444444444,
+      "relevance": 0.9555555555555556,
+      "correctness": 0.8333333333333334,
+      "avg_gen_ms": 688.4653111078983,
+      "avg_total_ms": 759.737355553726,
+      "avg_prompt_tokens": 247.66666666666666,
+      "avg_completion_tokens": 19.77777777777778,
+      "avg_total_tokens": 267.44444444444446
+    },
+    "hybrid_rerank": {
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "mrr@10": 1.0,
+      "avg_retrieval_ms": 265.36819443248936,
+      "faithfulness": 1.0,
+      "relevance": 1.0,
+      "correctness": 0.9888888888888889,
+      "avg_gen_ms": 708.0208444385789,
+      "avg_total_ms": 973.3890388710684,
+      "avg_prompt_tokens": 373.94444444444446,
+      "avg_completion_tokens": 20.88888888888889,
+      "avg_total_tokens": 394.83333333333337
+    }
+  },
+  "configs": {
+    "baseline": {
+      "size": 50,
+      "overlap": 0,
+      "mode": "semantic",
+      "rerank": false
+    },
+    "hybrid_rerank": {
+      "size": 80,
+      "overlap": 30,
+      "mode": "hybrid",
+      "rerank": true
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "k": 3,
+  "summaries": {
+    "baseline": {
+      "hit@1": 0.6666666666666666,
+      "hit@3": 0.7777777777777778,
+      "recall@3": 0.7777777777777778,
+      "mrr@10": 0.75,
+      "avg_retrieval_ms": 64.28782777058788,
+      "faithfulness": 0.9444444444444444,
+      "relevance": 1.0,
+      "correctness": 0.8333333333333334,
+      "avg_gen_ms": 624.1237722182026,
+      "avg_total_ms": 688.4115999887905,
+      "avg_prompt_tokens": 247.66666666666666,
+      "avg_completion_tokens": 19.5,
+      "avg_total_tokens": 267.16666666666663
+    },
+    "overlap_chunks": {
+      "hit@1": 0.8888888888888888,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "mrr@10": 0.9351851851851852,
+      "avg_retrieval_ms": 56.53323333050745,
+      "faithfulness": 1.0,
+      "relevance": 1.0,
+      "correctness": 0.9888888888888889,
+      "avg_gen_ms": 595.9675666688579,
+      "avg_total_ms": 652.5007999993653,
+      "avg_prompt_tokens": 373.72222222222223,
+      "avg_completion_tokens": 20.27777777777778,
+      "avg_total_tokens": 394.0
+    },
+    "hybrid": {
+      "hit@1": 0.9444444444444444,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "mrr@10": 0.9722222222222222,
+      "avg_retrieval_ms": 78.89622777131282,
+      "faithfulness": 1.0,
+      "relevance": 1.0,
+      "correctness": 1.0,
+      "avg_gen_ms": 670.2962111093155,
+      "avg_total_ms": 749.1924388806284,
+      "avg_prompt_tokens": 373.22222222222223,
+      "avg_completion_tokens": 20.555555555555557,
+      "avg_total_tokens": 393.77777777777777
+    },
+    "hybrid_rerank": {
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "recall@3": 1.0,
+      "mrr@10": 1.0,
+      "avg_retrieval_ms": 253.09017222672185,
+      "faithfulness": 1.0,
+      "relevance": 1.0,
+      "correctness": 0.9888888888888889,
+      "avg_gen_ms": 706.4100666611921,
+      "avg_total_ms": 959.500238887914,
+      "avg_prompt_tokens": 373.94444444444446,
+      "avg_completion_tokens": 20.5,
+      "avg_total_tokens": 394.44444444444446
+    }
+  },
+  "configs": {
+    "baseline": {
+      "size": 50,
+      "overlap": 0,
+      "mode": "semantic",
+      "rerank": false
+    },
+    "overlap_chunks": {
+      "size": 80,
+      "overlap": 30,
+      "mode": "semantic",
+      "rerank": false
+    },
+    "hybrid": {
+      "size": 80,
+      "overlap": 30,
+      "mode": "hybrid",
+      "rerank": false
+    },
+    "hybrid_rerank": {
+      "size": 80,
+      "overlap": 30,
+      "mode": "hybrid",
+      "rerank": true
+    }
+  }
+}
